@@ -1,0 +1,869 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+  <title>PNE_OBJETIVOS_1_E_2.md — Acesso e Qualidade na Educação Infantil</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #141413;
+      --bg-subtle: #1a1918;
+      --bg-card: #1f1e1c;
+      --bg-code: #1d1c1a;
+      --border: #2a2926;
+      --border-soft: #22211f;
+      --border-hover: #44423d;
+
+      --text-title: #e6e2da;
+      --text-body: #c7c4bc;
+      --text-strong: #ece8e0;
+      --text-muted: #8e8b84;
+      --text-dim: #66635d;
+
+      --accent: #e0522b;
+      --accent-soft: rgba(224, 82, 43, 0.12);
+
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      background-color: var(--bg);
+      color: var(--text-body);
+      font-family: var(--font-sans);
+      font-size: 17px;
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      -webkit-text-size-adjust: 100%;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text-body);
+      min-height: 100vh;
+      padding: 4.5rem 3cm 7rem;
+      position: relative;
+    }
+
+    .progress-filament {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 2px;
+      width: 0%;
+      background-color: var(--accent);
+      z-index: 100;
+      transition: width 0.08s linear;
+    }
+
+    .sheet {
+      width: calc(100% - 6cm);
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0;
+    }
+
+    @media (min-width: 1600px) {
+      .sheet {
+        width: calc(100% - 6cm);
+        max-width: 1180px;
+      }
+    }
+
+    @media (max-width: 900px) {
+      body {
+        padding: 3rem 1.25rem 5rem;
+      }
+      .sheet {
+        width: 100%;
+        max-width: 100%;
+      }
+    }
+
+    .meta-kicker {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 0.75rem;
+    }
+
+    h1.doc-title {
+      font-size: clamp(2rem, 4.6vw, 3.2rem);
+      font-weight: 800;
+      color: var(--text-title);
+      letter-spacing: -0.045em;
+      line-height: 1.08;
+      margin-bottom: 1.25rem;
+    }
+
+    h1.doc-title span.ext {
+      color: var(--accent);
+    }
+
+    .lead-quote {
+      font-family: var(--font-mono);
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      border-left: 2px solid var(--accent);
+      padding: 0.35rem 0 0.35rem 1rem;
+      margin-bottom: 2rem;
+      line-height: 1.6;
+      text-align: justify;
+      text-justify: inter-word;
+      hyphens: auto;
+    }
+
+    .lead-quote::before {
+      content: "> ";
+      color: var(--accent);
+      font-weight: 500;
+    }
+
+    .action-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 2.25rem;
+    }
+
+    .btn-link {
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      padding: 0.55rem 0.95rem;
+      border-radius: 4px;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      transition: all 0.15s ease;
+    }
+
+    .btn-primary {
+      background-color: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid rgba(224, 82, 43, 0.35);
+      font-weight: 600;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent);
+      color: #fff;
+    }
+
+    .btn-secondary {
+      background-color: rgba(255, 255, 255, 0.04);
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+    }
+
+    .btn-secondary:hover {
+      background-color: rgba(255, 255, 255, 0.08);
+      color: var(--text-title);
+      border-color: var(--border-hover);
+    }
+
+    .md-toc {
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 1.15rem 1.35rem;
+      margin-bottom: 2.75rem;
+      font-family: var(--font-mono);
+      font-size: 0.83rem;
+    }
+
+    .md-toc-title {
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      font-size: 0.72rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .md-toc-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.5rem 1.5rem;
+      list-style: none;
+    }
+
+    @media (min-width: 680px) {
+      .md-toc-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .md-toc-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .md-toc-grid a {
+      color: var(--text-title);
+      text-decoration: none;
+      transition: color 0.15s ease;
+    }
+
+    .md-toc-grid a:hover {
+      color: var(--accent);
+    }
+
+    .md-toc-grid .num {
+      color: var(--accent);
+      margin-right: 0.35rem;
+    }
+
+    h2 {
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: var(--text-title);
+      letter-spacing: -0.025em;
+      margin: 3.2rem 0 1.2rem;
+      padding-bottom: 0.55rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h2::before {
+      content: "## ";
+      font-family: var(--font-mono);
+      color: var(--accent);
+      font-weight: 500;
+      font-size: 1.15rem;
+    }
+
+    h3 {
+      font-size: 1.12rem;
+      font-weight: 700;
+      color: var(--text-title);
+      letter-spacing: -0.015em;
+      margin: 2rem 0 0.8rem;
+    }
+
+    h3::before {
+      content: "### ";
+      font-family: var(--font-mono);
+      color: var(--accent);
+      font-weight: 500;
+      font-size: 0.95rem;
+    }
+
+    p {
+      margin-bottom: 1.05rem;
+      text-align: justify;
+      text-justify: inter-word;
+      hyphens: auto;
+    }
+
+    strong {
+      color: var(--text-strong);
+      font-weight: 600;
+    }
+
+    .md-hr {
+      font-family: var(--font-mono);
+      color: var(--text-dim);
+      font-size: 0.85rem;
+      margin: 2.75rem 0;
+      letter-spacing: 0.15em;
+      user-select: none;
+    }
+
+    ul.md-list {
+      list-style: none;
+      margin: 0.75rem 0 1.35rem;
+      padding-left: 0;
+    }
+
+    ul.md-list li {
+      position: relative;
+      padding-left: 1.3rem;
+      margin-bottom: 0.75rem;
+      text-align: justify;
+      text-justify: inter-word;
+      hyphens: auto;
+    }
+
+    ul.md-list li::before {
+      content: "*";
+      font-family: var(--font-mono);
+      color: var(--accent);
+      font-weight: 600;
+      position: absolute;
+      left: 0.15rem;
+      top: 0;
+    }
+
+    .concept-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.1rem;
+      margin: 1.25rem 0 2rem;
+    }
+
+    @media (min-width: 760px) {
+      .concept-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .concept-grid.three-col {
+      grid-template-columns: 1fr;
+    }
+
+    @media (min-width: 960px) {
+      .concept-grid.three-col {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .card {
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 1.25rem 1.35rem;
+    }
+
+    .card-kicker {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      color: var(--accent);
+      margin-bottom: 0.45rem;
+    }
+
+    .card-title {
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--text-title);
+      margin-bottom: 0.6rem;
+      line-height: 1.35;
+    }
+
+    .card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .callout {
+      background-color: var(--bg-card);
+      border-left: 3px solid var(--accent);
+      border-top: 1px solid var(--border);
+      border-right: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      border-radius: 0 6px 6px 0;
+      padding: 1.15rem 1.35rem;
+      margin: 1.5rem 0 2rem;
+    }
+
+    .callout-label {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--accent);
+      margin-bottom: 0.5rem;
+    }
+
+    .callout p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Official Legal Table */
+    .law-block {
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      overflow: hidden;
+      margin: 1.25rem 0 2.2rem;
+      background-color: var(--bg-subtle);
+    }
+
+    .law-row {
+      display: grid;
+      grid-template-columns: 170px 1fr;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .law-row:last-child {
+      border-bottom: none;
+    }
+
+    .law-row.is-objective {
+      background-color: var(--bg-card);
+    }
+
+    .law-row.is-meta {
+      background-color: rgba(224, 82, 43, 0.05);
+    }
+
+    .law-key {
+      font-family: var(--font-mono);
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--accent);
+      padding: 0.95rem 1rem;
+      border-right: 1px solid var(--border);
+      background-color: rgba(0, 0, 0, 0.18);
+    }
+
+    .law-val {
+      padding: 0.95rem 1.2rem;
+      font-size: 0.95rem;
+      line-height: 1.68;
+      text-align: justify;
+      text-justify: inter-word;
+      hyphens: auto;
+    }
+
+    @media (max-width: 720px) {
+      .law-row {
+        grid-template-columns: 1fr;
+      }
+      .law-key {
+        border-right: none;
+        border-bottom: 1px solid var(--border-soft);
+        padding: 0.65rem 1rem 0.5rem;
+      }
+      .law-val {
+        padding: 0.75rem 1rem 0.95rem;
+      }
+    }
+
+    footer.doc-footer {
+      margin-top: 4rem;
+      padding-top: 1.4rem;
+      border-top: 1px solid var(--border);
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      color: var(--text-dim);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+    }
+
+    footer.doc-footer a {
+      color: var(--text-muted);
+      text-decoration: none;
+    }
+
+    footer.doc-footer a:hover {
+      color: var(--accent);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="progress-filament" id="progressBar"></div>
+
+  <main class="sheet">
+
+    <div class="portal-nav-bar" style="margin-bottom: 2rem; padding: 0.75rem 0; border-bottom: 1px solid rgba(255,255,255,0.1); font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 0.85rem;">
+      <a href="index.html" style="color: #e0522b; text-decoration: none; font-weight: 600; display: inline-flex; align-items: center; gap: 6px;">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="19" y1="12" x2="5" y2="12"></line>
+          <polyline points="12 19 5 12 12 5"></polyline>
+        </svg>
+        Voltar para o Portal Home
+      </a>
+    </div>
+
+    <div class="meta-kicker">// lei nº 15.388, de 14 de abril de 2026 · plano nacional de educação (pne 2026–2036)</div>
+    <h1 class="doc-title">PNE: Objetivos 1 &amp; 2 <span class="ext">.md</span></h1>
+    <div class="lead-quote">
+      Educação Infantil no novo Plano Nacional de Educação (Anexo I): tradução sem juridiquês das metas e estratégias centrais, leitura social e política das disputas de classe, raça, gênero e financiamento, além da íntegra oficial de todas as metas e das 37 estratégias (1.1–1.13 e 2.1–2.24).
+    </div>
+
+    <div class="action-bar">
+      <a href="Objetivo_1_e_2_PNE.pdf" class="btn-link btn-primary" target="_blank" rel="noopener">Abrir PDF Original (Objetivos 1 e 2) <span>↗</span></a>
+      <a href="Objetivo_1_e_2_PNE.pdf" class="btn-link btn-secondary" download>Baixar PDF</a>
+      <a href="#integra-obj1" class="btn-link btn-secondary">Ir para Íntegra — Obj. 1</a>
+      <a href="#integra-obj2" class="btn-link btn-secondary">Ir para Íntegra — Obj. 2</a>
+    </div>
+
+    <nav class="md-toc" aria-label="Sumário">
+      <div class="md-toc-title">// sumário do documento</div>
+      <ul class="md-toc-grid">
+        <li><a href="#linguagem-simples"><span class="num">01.</span>Metas &amp; 3 Estratégias Centrais (Sem Juridiquês)</a></li>
+        <li><a href="#contexto-politico"><span class="num">02.</span>Contexto Social &amp; Leitura Política</a></li>
+        <li><a href="#integra-obj1"><span class="num">03.</span>Íntegra Oficial: Objetivo 1 (Metas + 13 Estratégias)</a></li>
+        <li><a href="#integra-obj2"><span class="num">04.</span>Íntegra Oficial: Objetivo 2 (Metas + 24 Estratégias)</a></li>
+        <li><a href="#calendario"><span class="num">05.</span>Prazos no Calendário Sistematizado (Anexo IV)</a></li>
+      </ul>
+    </nav>
+
+    <!-- ================================================================== -->
+    <!-- SEÇÃO 01: LINGUAGEM SIMPLES                                        -->
+    <!-- ================================================================== -->
+    <h2 id="linguagem-simples">01. Sem Juridiquês: O que são as Metas e 3 Estratégias Centrais de cada Objetivo</h2>
+
+    <p>
+      Na arquitetura do novo PNE (Lei nº 15.388/2026, com duração de 10 anos), os <strong>Objetivos</strong> apontam a mudança esperada ("onde queremos chegar"), as <strong>Metas</strong> funcionam como a linha de chegada concreta com números e prazos que permitem cobrar o poder público, e as <strong>Estratégias</strong> são o "como fazer" — as ações propostas para União, Estados, Distrito Federal e Municípios tirarem as metas do papel.
+    </p>
+
+    <h3>Objetivo 1 — Acesso à Educação Infantil (Creche e Pré-Escola)</h3>
+    <p>
+      A ideia central é ampliar de forma robusta a oferta de vagas em creche (0 a 3 anos) e garantir que absolutamente nenhuma criança de 4 a 5 anos fique fora da pré-escola.
+    </p>
+
+    <div class="concept-grid three-col">
+      <div class="card">
+        <div class="card-kicker">Meta 1.a · Creche</div>
+        <div class="card-title">Atender 100% da demanda manifesta + 60% nacional</div>
+        <p>Garantir vaga em creche para todas as famílias que solicitarem e alcançar, em nível nacional, pelo menos <strong>60% das crianças de até 3 anos</strong> matriculadas até o final dos 10 anos do PNE.</p>
+      </div>
+      <div class="card">
+        <div class="card-kicker">Meta 1.b · Equidade de Renda</div>
+        <div class="card-title">Desigualdade máxima de 10 p.p. entre ricos e pobres</div>
+        <p>Reduzir a distância no acesso à creche entre os 20% mais ricos (quintil superior) e os 20% mais pobres (quintil inferior) para, no máximo, <strong>10 pontos percentuais</strong> até o fim do decênio.</p>
+      </div>
+      <div class="card">
+        <div class="card-kicker">Meta 1.c · Pré-Escola</div>
+        <div class="card-title">Universalizar 4 e 5 anos em até 2 anos</div>
+        <p>Como a pré-escola já é etapa obrigatória, a meta é matricular <strong>100% das crianças de 4 e 5 anos</strong> rapidamente — até o segundo ano de vigência do PNE.</p>
+      </div>
+    </div>
+
+    <p><strong>3 Estratégias Centrais do Objetivo 1 destrinchadas:</strong></p>
+    <ul class="md-list">
+      <li><strong>Estratégia 1.1 — Redistribuição de recursos para quem não fecha a conta:</strong> Como a Educação Infantil é responsabilidade municipal, cidades pequenas ou mais pobres não conseguem construir e equipar creches sozinhas. Essa estratégia reforça o papel redistributivo da União e dos Estados para reduzir desigualdades de financiamento municipal — bancando construção, reforma, adequação de escolas e compra de móveis e equipamentos.</li>
+      <li><strong>Estratégia 1.3 — Busca ativa e levantamento real de demanda:</strong> Não basta abrir vaga e esperar quem tem informação aparecer. Secretarias de educação, saúde, assistência social e órgãos de proteção à infância devem atuar juntos para localizar crianças fora da escola, informar famílias sobre o direito à matrícula (e o caráter opcional da creche) e combater evasão e abandono.</li>
+      <li><strong>Estratégia 1.5 — Critérios de priorização na fila da creche:</strong> Enquanto não há vaga imediata para todos, a estratégia induz regras transparentes de prioridade na fila que promovam equidade étnico-racial e reduzam desigualdades socioeconômicas — atacando diretamente o abismo medido pela Meta 1.b.</li>
+    </ul>
+
+    <h3>Objetivo 2 — Qualidade da Educação Infantil</h3>
+    <p>
+      Expandir matrícula sem padrão mínimo transforma a creche em "depósito de crianças". O Objetivo 2 trava a régua de qualidade para toda a rede, exigindo estrutura, equipe, gestão e propósito pedagógico real.
+    </p>
+
+    <div class="concept-grid">
+      <div class="card">
+        <div class="card-kicker">Meta 2.a · Qualidade na Creche</div>
+        <div class="card-title">100% das creches nos padrões nacionais de qualidade</div>
+        <p>Toda oferta de creche precisa cumprir padrões nacionais cobrindo, no mínimo: <strong>infraestrutura física, profissionais da educação, condições de gestão, recursos pedagógicos, acessibilidade e práticas pedagógicas alinhadas à BNCC e com intencionalidade educativa</strong>.</p>
+      </div>
+      <div class="card">
+        <div class="card-kicker">Meta 2.b · Qualidade na Pré-Escola</div>
+        <div class="card-title">100% das pré-escolas nos padrões nacionais de qualidade</div>
+        <p>Exatamente os mesmos seis pilares mínimos de qualidade exigidos para a creche (prédio, equipe, gestão, recursos, acessibilidade e prática alinhada à BNCC com intencionalidade educativa) aplicados a <strong>toda a oferta de pré-escola</strong>.</p>
+      </div>
+    </div>
+
+    <p><strong>3 Estratégias Centrais do Objetivo 2 destrinchadas:</strong></p>
+    <ul class="md-list">
+      <li><strong>Estratégia 2.1 — Traduzir "qualidade" em parâmetros concretos:</strong> Determina revisar e aplicar padrões nacionais que englobam estrutura física, alimentação, transporte, gestão pedagógica, materiais, profissionais e um ponto crítico do cotidiano escolar: o <strong>número máximo de crianças por sala</strong> — respeitando acessibilidade universal, inclusão e diversidades territoriais.</li>
+      <li><strong>Estratégia 2.10 — Índice de qualidade para todos os municípios:</strong> Sem medição periódica, padrão de qualidade vira promessa abstrata. A estratégia cria um índice nacional de qualidade da educação infantil aplicado a todos os municípios brasileiros, permitindo monitorar continuamente o que está avançando e onde há gargalos.</li>
+      <li><strong>Estratégia 2.17 — Formação mínima e valorização dos auxiliares de sala:</strong> Enfrenta uma precarização histórica das creches ao estipular <strong>prazo de até 3 anos</strong> para regulamentar a exigência de formação pedagógica mínima (nível médio na modalidade normal ou nível médio com formação pedagógica específica) para profissionais que auxiliam professores regentes — além de incentivar carreira, formação continuada e piso salarial na rede pública.</li>
+    </ul>
+
+    <div class="md-hr">---</div>
+
+    <!-- ================================================================== -->
+    <!-- SEÇÃO 02: CONTEXTO SOCIAL E POLÍTICO                               -->
+    <!-- ================================================================== -->
+    <h2 id="contexto-politico">02. Contexto Social &amp; Leitura Política</h2>
+
+    <p>
+      Por trás da redação legislativa fria do Anexo I, os Objetivos 1 e 2 concentram disputas estruturais do Brasil contemporâneo — envolvendo classe, raça, gênero, pacto federativo, orçamento público e o próprio significado social da primeira infância.
+    </p>
+
+    <div class="concept-grid">
+      <div class="card">
+        <div class="card-kicker">Eixo 01 · Classe, Raça &amp; Gênero</div>
+        <div class="card-title">Creche como política de trabalho e autonomia feminina</div>
+        <p>A Meta 1.b e a Estratégia 1.5 existem porque a falta de creche reproduz desigualdade desde o berço. Quem mais sofre com filas intermináveis é a mulher trabalhadora de baixa renda — majoritariamente <strong>mulheres negras, periféricas e chefes de família</strong>. Sem creche em tempo integral (Estratégia 1.7), essa mulher é empurrada para a informalidade ou fora do mercado, perpetuando a pobreza em duas gerações ao mesmo tempo. Além disso, a busca ativa (1.3) desmonta a ilusão da "fila neutra": sistemas passivos beneficiam quem tem mais informação e tempo.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-kicker">Eixo 02 · Pacto Federativo</div>
+        <div class="card-title">Brasília cria a meta, o Município paga a conta?</div>
+        <p>Pela Constituição, a Educação Infantil é obrigação prioritária dos Municípios, mas a maior fatia da arrecadação tributária concentra-se na União. A Estratégia 1.1 toca exatamente nesse vespeiro político: sem redistribuição real de recursos (conectada ao Fundeb e ao Custo Aluno Qualidade no Objetivo 19), prefeituras pobres não conseguem cumprir pisos salariais nem padrões de infraestrutura, aprofundando o abismo regional entre cidades ricas e pobres.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-kicker">Eixo 03 · Disputa Ideológica</div>
+        <div class="card-title">"Depósito assistencialista" vs. direito à educação</div>
+        <p>Historicamente, a creche nasceu no Brasil vinculada à assistência social — vista como favor estatal para "guardar" filhos de trabalhadores pobres — enquanto a escola infantil privada era tratada como espaço de desenvolvimento. Quando as Metas 2.a e 2.b exigem <strong>intencionalidade educativa</strong> e limite de crianças por sala (2.1), o texto se posiciona politicamente contra uma "educação pobre para os pobres", afirmando que educar e cuidar são indissociáveis.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-kicker">Eixo 04 · Trabalho &amp; Terceirização</div>
+        <div class="card-title">Auxiliares precarizados e a disputa dos convênios</div>
+        <p>Duas batalhas quentes aparecem nas entrelinhas: (1) na <strong>Estratégia 2.17</strong>, o ataque ao "jeitinho" de prefeituras que contratam monitores/cuidadores mal pagos e sem formação pedagógica para driblar o piso do magistério; e (2) na <strong>Estratégia 1.8</strong>, o meio-termo sobre creches conveniadas com ONGs/entidades sem fins lucrativos — o PNE não proíbe o conveniamento, mas exige transparência, padrão de qualidade igual ao estatal e controle social.</p>
+      </div>
+    </div>
+
+    <div class="callout">
+      <div class="callout-label">// Eixo 05 · Accountability vs. Vitrine Eleitoral (Estratégia 2.10)</div>
+      <p>
+        Criar um <strong>índice municipal de qualidade da educação infantil</strong> tem duplo gume político. Por um lado, empodera famílias, conselhos, sindicatos e o Ministério Público para cobrar prefeitos com dados objetivos — impedindo propaganda vazia de "zeramos a fila" quando as salas estão superlotadas. Por outro, carrega o risco constante de virar ranking punitivo contra municípios pobres caso a nota baixa não venha acompanhada de mais assistência técnica e dinheiro redistributivo da União. No fundo, os Objetivos 1 e 2 colocam uma pergunta direta: o país tratará a primeira infância como prioridade real de orçamento ou apenas como promessa eleitoral a cada quatro anos?
+      </p>
+    </div>
+
+    <div class="md-hr">---</div>
+
+    <!-- ================================================================== -->
+    <!-- SEÇÃO 03: ÍNTEGRA OFICIAL — OBJETIVO 1                             -->
+    <!-- ================================================================== -->
+    <h2 id="integra-obj1">03. Íntegra Oficial (Anexo I): Objetivo 1 — Acesso à Educação Infantil</h2>
+    <p>
+      Transcrição integral da seção <strong>1) Acesso à Educação Infantil</strong> do Anexo I da Lei nº 15.388, de 14 de abril de 2026 (Objetivo 1, Metas 1.a a 1.c e Estratégias 1.1 a 1.13).
+    </p>
+
+    <div class="law-block">
+      <div class="law-row is-objective">
+        <div class="law-key">Objetivo 1</div>
+        <div class="law-val"><strong>Ampliar a oferta de matrículas em creche e universalizar a pré-escola.</strong></div>
+      </div>
+      <div class="law-row is-meta">
+        <div class="law-key">Meta 1.a.</div>
+        <div class="law-val">Ampliar a oferta de educação infantil para atender 100% (cem por cento) da demanda manifesta por creche e, em nível nacional, atingir, no mínimo, 60% (sessenta por cento) das crianças de até 3 (três) anos ao final da vigência deste Plano Nacional de Educação (PNE).</div>
+      </div>
+      <div class="law-row is-meta">
+        <div class="law-key">Meta 1.b.</div>
+        <div class="law-val">Reduzir, a no máximo 10 p.p. (dez pontos percentuais), a desigualdade de acesso à creche entre as crianças do quintil de renda familiar <em>per capita</em> mais elevado e as do quintil de renda familiar <em>per capita</em> mais baixo até o final da vigência deste PNE.</div>
+      </div>
+      <div class="law-row is-meta">
+        <div class="law-key">Meta 1.c.</div>
+        <div class="law-val">Universalizar, até o segundo ano do período de vigência deste PNE, o acesso à educação infantil na pré-escola, para atender a todas as crianças de 4 (quatro) a 5 (cinco) anos.</div>
+      </div>
+      <div class="law-row">
+        <div class="law-key">Estratégia 1.1.</div>
+        <div class="law-val">Reforçar e consolidar o papel redistributivo da União e dos Estados, em regime de colaboração com os Municípios, com vistas a reduzir as desigualdades na capacidade de financiamento municipal, inclusive em relação à construção, à reestruturação e à adequação de unidades escolares de educação infantil e à aquisição de equipamentos e mobiliários.</div>
+      </div>
+      <div class="law-row">
+        <div class="law-key">Estratégia 1.2.</div>
+        <div class="law-val">Implementar políticas de construção, reestruturação e adequação de creches e escolas, e de aquisição de equipamentos, considerando estrutura que garanta a sustentabilidade socioambiental e a arquitetura inclusiva, prioritariamente em unidades que atendam crianças em situação de vulnerabilidade socioeconômica e unidades localizadas em zonas periféricas e rurais, de forma a atender à demanda de acordo com as necessidades dos estudantes e garantir padrões nacionais de qualidade.</div>
+      </div>
+      <div class="law-row">
+        <div class="law-key">Estratégia 1.3.</div>
+        <div class="law-val">Apoiar técnica e financeiramente, em regime de colaboração, a instituição de política de levantamento de demanda por creche e de busca ativa na educação infantil, com caráter informativo acerca do direito à matrícula da criança e à opção da família no caso das creches, coordenada e monitorada pelas secretarias de educação, em parceria com órgãos públicos de assistência social ou de saúde e com outras instituições do Sistema de Garantia de Direitos da Criança e do Adolescente (SGDCA), com vistas a aumentar o acesso e a reduzir a evasão e o abandono nessa etapa da educação básica.</div>
+      </div>
+      <div class="law-row">
+        <div class="law-key">Estratégia 1.4.</div>
+        <div class="law-val">Definir e adotar, em regime de colaboração, instrumento nacional para levantamento da demanda por vagas em creche, alinhado com a Lei nº 14.851, de 3 de maio de 2024.</div>
+      </div>
+      <div class="law-row">
+        <div class="law-key">Estratégia 1.5.</div>
+        <div class="law-val">Induzir a adoção de critérios e mecanismos de priorização de atendimento à demanda por creche, de modo a promover equidade étnico-racial e reduzir as desigualdades de nível socioeconômico.</div>
+      </div>
+      <div class="law-row">
+        <div class="law-key">Estratégia 1.6.</div>
+        <div class="law-val">Promover políticas de equalização e fortalecer o acompanhamento e o monitoramento do acesso e da permanência das crianças na educação infantil, em especial aquelas em situação de vulnerabilidade socioeconômica, as negras, as indígenas, as quilombolas, as do campo, as das águas, as das florestas, as refugiadas e as que integram o público da educação especial, em colaboração com as famílias e com os órgãos públicos de assistência social, saúde e proteção à infância.</div>
+      </div>
+      <div class="law-row">
+        <div class="law-key">Estratégia 1.7.</div>
+        <div class="law-val">Ampliar o acesso à educação infantil integral, com espaços e tempos apropriados às atividades educativas, de forma a garantir padrões nacionais de qualidade, com vistas a priorizar o atendimento das crianças em situação de vulnerabilidade socioeconômica.</div>
+      </div>
+      <div class="law-row">
+        <div class="law-key">Estratégia 1.8.</div>
+        <div class="law-val">Publicizar, monitorar e avaliar as parcerias com entidades sem fins lucrativos, assegurando o cumprimento dos padrões nacionais de qualidade da educação infantil, bem como a observância dos critérios de transparência e a submissão aos mecanismos de controle social, interno e externo, na forma da lei.</div>
+      </div>
+      <div class="law-row">
+        <div class="law-key">Estratégia 1.9.</div>
+        <div class="law-val">Induzir a adoção de incentivos para favorecer a alocação de profissionais do magistério experientes em escolas localizadas em áreas de difícil acesso ou que atendam crianças em situação de vulnerabilidade socioeconômica, negras, indígenas, quilombolas, do campo, das águas e das florestas, bem como o público da educação especial, com o objetivo de reduzir as desigualdades de aprendizagem e de proporcionar desenvolvimento integral das crianças.</div>
+      </div>
+      <div class="law-row">
+        <div class="law-key">Estratégia 1.10.</div>
+        <div class="law-val">Implementar políticas com vistas a extinguir turmas multietapas com estudantes da educação infantil e do ensino fundamental, a fim de assegurar o atendimento das especificidades das crianças da educação infantil.</div>
+      </div>
+      <div class="law-row">
+        <div class="law-key">Estratégia 1.11.</div>
+        <div class="law-val">Instituir parâmetros nacionais e regramentos que orientem e permitam, quando necessário, processos de nucleação escolar na educação infantil, considerados os aspectos culturais, territoriais, de alimentação e de transporte escolar e a consulta às comunidades escolares envolvidas.</div>
+      </div>
+      <div class="law-row">
+        <div class="law-key">Estratégia 1.12.</div>
+        <div class="law-val">Promover políticas públicas específicas de assistência técnica e financeira para induzir a ampliação da oferta de creche e pré-escola em regiões e localidades com os menores índices de atendimento.</div>
+      </div>
+      <div class="law-row">
+        <div class="law-key">Estratégia 1.13.</div>
+        <div class="law-val">Instituir, em regime de colaboração, campanha anual de comunicação voltada às famílias sobre o direito à creche e o direito e a obrigatoriedade de matrícula na pré-escola.</div>
+      </div>
+    </div>
+
+    <div class="md-hr">---</div>
+
+    <!-- ================================================================== -->
+    <!-- SEÇÃO 04: ÍNTEGRA OFICIAL — OBJETIVO 2                             -->
+    <!-- ================================================================== -->
+    <h2 id="integra-obj2">04. Íntegra Oficial (Anexo I): Objetivo 2 — Qualidade da Educação Infantil</h2>
+    <p>
+      Transcrição integral da seção <strong>2) Qualidade da Educação Infantil</strong> do Anexo I da Lei nº 15.388, de 14 de abril de 2026 (Objetivo 2, Metas 2.a e 2.b e Estratégias 2.1 a 2.24).
+    </p>
+
+    <div class="law-block">
+      <div class="law-row is-objective">
+        <div class="law-key">Objetivo 2</div>
+        <div class="law-val"><strong>Garantir a qualidade da oferta de educação infantil.</strong></div>
+      </div>
+      <div class="law-row is-meta">
+        <div class="law-key">Meta 2.a.</div>
+        <div class="law-val">Assegurar que toda a oferta de creche alcance padrões nacionais de qualidade para a educação infantil, considerados, no mínimo, as dimensões de infraestrutura física, os profissionais da educação, as condições de gestão, os recursos pedagógicos, a acessibilidade e as práticas pedagógicas alinhadas à Base Nacional Comum Curricular (BNCC) e com intencionalidade educativa.</div>
+      </div>
+      <div class="law-row is-meta">
+        <div class="law-key">Meta 2.b.</div>
+        <div class="law-val">Assegurar que toda a oferta de pré-escola alcance padrões nacionais de qualidade para educação infantil, considerados, no mínimo, as dimensões de infraestrutura física, os profissionais da educação, as condições de gestão, os recursos pedagógicos, a acessibilidade e as práticas pedagógicas alinhadas à BNCC e com intencionalidade educativa.</div>
+      </div>
+      <div class="law-row">
+        <div class="law-key">Estratégia 2.1.</div>
+        <div class="law-val">Revisar e implementar, em regime de colaboração, padrões nacionais de qualidade da educação infantil, abrangendo a infraestrutura, a alimentação, o transporte escolar e as condições de gestão, em especial o planejamento e a gestão pedagógica, os recursos pedagógicos, os profissionais da educação e o número de crianças por sala, de forma a respeitar o desenho universal de acessibilidade, a inclusão, as diversidades territoriais e as especificidades das etapas e das modalidades de ensino.</div>
+      </div>
+      <div class="law-row">
+        <div class="law-key">Estratégia 2.2.</div>
+        <div class="law-val">Implementar e monitorar periodicamente, em regime de colaboração, as Diretrizes Operacionais Nacionais de Qualidade e Equidade para a Educação Infantil, considerando ações, responsáveis e prazos, de modo a orientar o planejamento e a execução de políticas públicas para a etapa.</div>
+      </div>
+      <div class="law-row">
+        <div class="law-key">Estratégia 2.3.</div>
+        <div class="law-val">Incentivar práticas pedagógicas articuladas aos campos de experiência da educação infantil, contempladas as áreas e os temas transversais previstos na Lei nº 9.394, de 20 de dezembro de 1996 (Lei de Diretrizes e Bases da Educação Nacional), e na BNCC.</div>
+      </div>
+      <div class="law-row">
+        <div class="law-key">Estratégia 2.4.</div>
+        <div class="law-val">Garantir a integração e a continuidade dos processos de aprendizagem das crianças entre a educação infantil e os anos iniciais do ensino fundamental, consideradas as especificidades de cada etapa.</div>
+      </div>
+      <div class="law-row">
+        <div class="law-key">Estratégia 2.5.</div>
+        <div class="law-val">Garantir o acesso a uma variedade de recursos que possibilitem a ampla participação das crianças, como brinquedos, livros, materiais pedagógicos, áreas de contato com a natureza e áreas externas e internas devidamente organizadas.</div>
+      </div>
+      <div class="law-row">
+        <div class="law-key">Estratégia 2.6.</div>
+        <div class="law-val">Ampliar o acesso a materiais para jogos e esportes e as oportunidades de formação continuada dos profissionais da educação infantil, a fim de incentivar práticas pedagógicas com interações e brincadeiras vinculadas ao movimento.</div>
+      </div>
+      <div class="law-row">
+        <div class="law-key">Estratégia 2.7.</div>
+        <div class="law-val">Aperfeiçoar a avaliação nacional da educação infantil, com base em padrões nacionais de qualidade, com vistas a garantir a interpretação pedagógica dos resultados em faixas de qualidade nas dimensões de infraestrutura física, profissionais da educação, condições de gestão, recursos pedagógicos, acessibilidade, interações e práticas pedagógicas.</div>
+      </div>
+      <div class="law-row">
+        <div class="law-key">Estratégia 2.8.</div>
+        <div class="law-val">Implementar, nas unidades escolares, múltiplas abordagens de avaliação do processo de desenvolvimento infantil, de acordo com as diretrizes curriculares nacionais para a Educação Infantil, com vistas a possibilitar a orientação e a reorientação do planejamento de educadores e equipes pedagógicas.</div>
+      </div>
+      <div class="law-row">
+        <div class="law-key">Estratégia 2.9.</div>
+        <div class="law-val">Induzir processos de autoavaliação das escolas, com foco na melhoria contínua dos processos de ensino-aprendizagem e desenvolvimento integral das crianças, e fortalecer os processos escolares de planejamento estratégico coletivo por meio da elaboração de projetos pedagógicos e de reuniões periódicas dos conselhos escolares e dos conselhos de classe, considerando a concepção de educação e cuidado como aspectos indissociáveis das ações dirigidas às crianças e a promoção da melhoria da qualidade da educação infantil.</div>
+      </div>
+      <div class="law-row">
+        <div class="law-key">Estratégia 2.10.</div>
+        <div class="law-val">Estabelecer índice de qualidade da educação infantil para todos os Municípios brasileiros, orientado pelos padrões nacionais de qualidade da educação infantil, para monitoramento periódico.</div>
+      </div>
+      <div class="law-row">
+        <div class="law-key">Estratégia 2.11.</div>
+        <div class="law-val">Induzir processos de formação das equipes gestoras das escolas, tendo em vista a implementação de parâmetros nacionais de qualidade da educação infantil.</div>
+      </div>
+      <div class="law-row">
+        <div class="law-key">Estratégia 2.12.</div>
+        <div class="law-val">Fortalecer a capacidade técnica e administrativa das secretarias de educação para promover o apoio pedagógico e de gestão escolar às unidades de educação infantil.</div>
+      </div>
+      <div class="law-row">
+        <div class="law-key">Estratégia 2.13.</div>
+        <div class="law-val">Implementar e fortalecer políticas e a articulação intersetorial, em regime de colaboração, entre as áreas de educação, saúde, assistência social, esporte e cultura, com foco no desenvolvimento integral das crianças.</div>
+      </div>
+      <div class="law-row">
+        <div class="law-key">Estratégia 2.14.</div>
+        <div class="law-val">Fortalecer a política nacional de formação inicial e continuada para a educação infantil, com ênfase nos objetivos de aprendizagem dos campos de experiência da educação infantil e de desenvolvimento integral da criança e no dever do Estado em relação à qualidade da oferta.</div>
+      </div>
+      <div class="law-row">
+        <div class="law-key">Estratégia 2.15.</div>
+        <div class="law-val">Incentivar a realização de concursos públicos periódicos para profissionais do magistério na educação infantil, assegurada sua inclusão nos planos de carreira do magistério dos Municípios.</div>
+      </div>
+      <div class="law-row">
+        <div class="law-key">Estratégia 2.16.</div>
+        <div class="law-val">Assegurar a todos os profissionais do magistério das redes públicas que atuam na educação infantil o piso salarial profissional nacional previsto na legislação federal.</div>
+      </div>
+      <div class="law-row">
+        <div class="law-key">Estratégia 2.17.</div>
+        <div class="law-val">Regulamentar, no prazo de 3 (três) anos, exigência de formação mínima em nível médio na modalidade normal ou em nível médio com formação pedagógica específica, para os profissionais que auxiliam os professores regentes da educação infantil e, para os das redes públicas, incentivar a valorização profissional com organização das carreiras, formação continuada e piso salarial profissional nacional dos profissionais da educação escolar, nos termos de lei federal.</div>
+      </div>
+      <div class="law-row">
+        <div class="law-key">Estratégia 2.18.</div>
+        <div class="law-val">Promover, em regime de colaboração, a formação pedagógica específica dos profissionais que auxiliam os professores regentes da educação infantil nas redes públicas, de modo a universalizar a formação mínima exigida na legislação até o final da vigência deste PNE.</div>
+      </div>
+      <div class="law-row">
+        <div class="law-key">Estratégia 2.19.</div>
+        <div class="law-val">Ampliar e fortalecer as parcerias entre Municípios, instituições de ensino superior, inclusive núcleos de pesquisa, e demais esferas de governo na oferta de formação continuada dos profissionais do magistério, de modo a incentivar que as práticas pedagógicas dos professores em sala de aula e as práticas coletivas de gestão do trabalho pedagógico incorporem os avanços de pesquisas relacionadas ao processo de ensino-aprendizagem e à melhoria da qualidade da educação infantil.</div>
+      </div>
+      <div class="law-row">
+        <div class="law-key">Estratégia 2.20.</div>
+        <div class="law-val">Ampliar o acesso a recursos pedagógicos diversificados nas creches e pré-escolas, com ênfase no acervo literário, incluindo obras de pequenas editoras para promover a diversidade de produções e o estímulo à leitura, garantida a qualidade das obras selecionadas pelo órgão público competente.</div>
+      </div>
+      <div class="law-row">
+        <div class="law-key">Estratégia 2.21.</div>
+        <div class="law-val">Incentivar práticas diárias de leitura dialogada de obras literárias e de atividades criadoras que envolvam professores e crianças, bem como políticas orientadas para incentivar práticas de leitura dialogada em casa, com o objetivo de promover a aprendizagem e o desenvolvimento integral.</div>
+      </div>
+      <div class="law-row">
+        <div class="law-key">Estratégia 2.22.</div>
+        <div class="law-val">Incentivar o fortalecimento da relação entre escola e família, em especial a participação dos pais ou responsáveis no processo de ensino-aprendizagem e no desenvolvimento integral das crianças, inclusive por meio de iniciativas de apoio ao exercício da parentalidade positiva.</div>
+      </div>
+      <div class="law-row">
+        <div class="law-key">Estratégia 2.23.</div>
+        <div class="law-val">Apoiar, em caráter complementar, programas de orientação às famílias, por meio da articulação das áreas de educação, saúde e assistência social, com foco no desenvolvimento integral das crianças até 5 (cinco) anos de idade.</div>
+      </div>
+      <div class="law-row">
+        <div class="law-key">Estratégia 2.24.</div>
+        <div class="law-val">Promover ações para a integração dos sistemas de dados oficiais, em especial relacionados aos beneficiários de programas de transferência de renda, em colaboração intersetorial, para monitoramento do cumprimento do direito à educação da criança e articulação de políticas públicas de proteção à infância.</div>
+      </div>
+    </div>
+
+    <div class="md-hr">---</div>
+
+    <!-- ================================================================== -->
+    <!-- SEÇÃO 05: CALENDÁRIO & PDF ORIGINAL                                -->
+    <!-- ================================================================== -->
+    <h2 id="calendario">05. Prazos-Chave (Anexo IV) &amp; Documento Original</h2>
+    <p>
+      Além do prazo geral de 10 anos do PNE (2026–2036), o <strong>Anexo IV (Calendário Sistematizado)</strong> destaca marcos específicos para os Objetivos 1 e 2:
+    </p>
+
+    <ul class="md-list">
+      <li><strong>Até o Ano 2 (2028):</strong> Universalizar a pré-escola para todas as crianças de 4 e 5 anos (<strong>Meta 1.c</strong>).</li>
+      <li><strong>Até o Ano 3 (2029):</strong> Regulamentar a exigência de formação mínima pedagógica para auxiliares de professores regentes na educação infantil e incentivar carreira, formação continuada e piso na rede pública (<strong>Estratégia 2.17</strong>).</li>
+      <li><strong>Periodicamente:</strong> Implementar e monitorar as Diretrizes Operacionais Nacionais de Qualidade e Equidade para a Educação Infantil (<strong>Estratégia 2.2</strong>) e incentivar concursos públicos periódicos com planos de carreira municipais para o magistério da educação infantil (<strong>Estratégia 2.15</strong>).</li>
+      <li><strong>Até o final do decênio (2036):</strong> Atingir 100% da demanda manifesta e mínimo de 60% nacional em creche (<strong>Meta 1.a</strong>), reduzir a desigualdade entre quintis de renda para no máximo 10 p.p. (<strong>Meta 1.b</strong>), alcançar padrões nacionais de qualidade em toda creche e pré-escola (<strong>Metas 2.a e 2.b</strong>) e universalizar a formação mínima dos auxiliares na rede pública (<strong>Estratégia 2.18</strong>).</li>
+    </ul>
+
+    <div class="action-bar" style="margin-top: 1.5rem;">
+      <a href="Objetivo_1_e_2_PNE.pdf" class="btn-link btn-primary" target="_blank" rel="noopener">Abrir PDF Original — Objetivo 1 e 2 (PNE) <span>↗</span></a>
+      <a href="Objetivo_1_e_2_PNE.pdf" class="btn-link btn-secondary" download>Baixar PDF Original</a>
+    </div>
+
+    <footer class="doc-footer">
+      <span>PNE (Lei nº 15.388/2026) · Objetivos 1 e 2 — Acesso e Qualidade na Educação Infantil</span>
+      <a href="index.html">← Voltar ao Portal</a>
+    </footer>
+
+  </main>
+
+  <div id="home-floating-btn" style="position: fixed; bottom: 24px; right: 24px; z-index: 99999;">
+    <a href="index.html" style="display: inline-flex; align-items: center; gap: 8px; background-color: #e0522b; color: #ffffff; padding: 10px 18px; border-radius: 999px; text-decoration: none; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 14px; font-weight: 600; box-shadow: 0 4px 16px rgba(0,0,0,0.45); border: 1px solid rgba(255,255,255,0.2); transition: all 0.2s ease;">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+        <polyline points="9 22 9 12 15 12 15 22"></polyline>
+      </svg>
+      <span>Home</span>
+    </a>
+  </div>
+
+  <script>
+    window.addEventListener('scroll', () => {
+      const scrollTop = window.scrollY;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+      document.getElementById('progressBar').style.width = pct + '%';
+    }, { passive: true });
+  </script>
+
+</body>
+</html>
